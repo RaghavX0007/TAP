@@ -1,4 +1,4 @@
-# MAC-KNOCK
+# TAP
 
 Knock on your MacBook to make things happen. A tiny menu-bar app that reads the motion
 sensor built into Apple Silicon MacBooks and turns knocks into actions: play/pause, mute,
